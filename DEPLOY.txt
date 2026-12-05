@@ -1,0 +1,15 @@
+DOUBLE DROP PHOTO CARD - READY TO DEPLOY (already built, nothing to install or build)
+
+EASIEST (about 1 minute, no GitHub needed):
+  1. Install Node.js once from nodejs.org (skip if you have it).
+  2. Windows: double-click  deploy.bat      Mac/Linux: run  sh deploy.sh
+  3. Log in to Vercel when asked and press Enter on the questions. You get your live link.
+
+VIA GITHUB -> VERCEL:
+  1. Create a NEW empty GitHub repo -> Add file -> Upload files -> select ALL files here (Ctrl+A) -> Commit.
+  2. vercel.com -> Add New -> Project -> import the repo.
+  3. Framework Preset: Other. Leave Build Command and Output Directory EMPTY. Click Deploy.
+
+NO ACCOUNT TRICKS: you can also drag this whole folder onto app.netlify.com/drop.
+
+After it is live, open /editor to start making cards. Photos never leave your device.
